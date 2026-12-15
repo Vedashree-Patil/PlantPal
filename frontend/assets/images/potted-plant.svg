@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 245" role="img" aria-labelledby="title">
+  <title id="title">Illustration of a leafy houseplant in a terracotta pot</title>
+  <ellipse cx="111" cy="220" rx="74" ry="12" fill="#dbe8cf"/>
+  <path d="M109 172V75m3 70L66 104m49 25 42-49m-46 23-25-47" fill="none" stroke="#638c4a" stroke-linecap="round" stroke-width="8"/>
+  <path d="M100 78C63 79 48 59 51 24c32-3 56 10 61 39-2 8-6 13-12 15Zm27-6c0-34 18-51 52-54 9 30-2 52-31 63-9 1-16-2-21-9ZM81 116c-28 0-44-17-44-46 28-4 48 7 54 32-1 7-5 12-10 14Zm51-14c4-29 22-43 50-42 4 27-9 46-36 53-7 0-12-3-14-11Z" fill="#74a55d"/>
+  <path d="M105 75 69 36m55 36 37-28M84 113 51 83m78 18 33-38" fill="none" stroke="#c7dda7" stroke-linecap="round" stroke-width="3"/>
+  <path d="m54 157h114l-13 62H67z" fill="#c78561"/>
+  <path d="M48 151h126v18H48z" rx="7" fill="#d69a72"/>
+  <path d="M67 181h88m-81 19h74" stroke="#b77755" stroke-linecap="round" stroke-width="4" opacity=".65"/>
+  <path d="M66 164h90" stroke="#e9b38e" stroke-linecap="round" stroke-width="3" opacity=".7"/>
+</svg>

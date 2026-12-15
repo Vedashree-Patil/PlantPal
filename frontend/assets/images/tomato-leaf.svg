@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" role="img" aria-labelledby="title">
+  <title id="title">Tomato leaf with early blight spotting illustration</title>
+  <rect width="160" height="120" rx="18" fill="#f5eddc"/>
+  <path d="M27 86c8-26 8-46 14-56 9 10 18 12 28 1 4 14 13 18 24 11 2 14 12 17 24 12-7 29-34 46-79 45" fill="#75a45b"/>
+  <path d="M32 94c32-26 52-41 78-55" fill="none" stroke="#d6e5ad" stroke-width="3"/>
+  <g fill="#9b713b"><circle cx="66" cy="59" r="5"/><circle cx="89" cy="51" r="4"/><circle cx="76" cy="78" r="6"/><circle cx="105" cy="74" r="4"/></g>
+</svg>
